@@ -1,5 +1,7 @@
 .cuadro{
-    width: 100px;
-    height: 100px;
-    background: rgb(95, 255, 133);
+    width: 500px;
+    height: 500px;
+    background: rgb(95, 210, 255);
+    margin: 50px;
+    border-radius: 500px
 }
